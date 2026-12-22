@@ -1,5 +1,16 @@
 # LeetCode 3545 - Minimum Deletions for At Most K Distinct Characters
 
+Problem: https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
+
+## Approach
+
+Count every lowercase letter in a fixed 26-slot frequency array, sort the frequencies in ascending order, and sum the first `26 - k` entries. Keeping the `k` most frequent characters minimizes deletions, and unused letters contribute zero at the front of the sorted array.
+
+## Complexity
+
+- Time: O(n + 26 log 26), which is O(n) for the fixed 26-letter alphabet.
+- Space: O(26), which is O(1).
+
 ---
 
 ## Java
